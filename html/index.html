@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/styles.css">
+    <title>Comamander Keen</title>
+</head>
+<body>
+    <header>
+        <h1>Deelname prijsvraag - Commander Keen: Goodbye Galaxy!</h1>
+    </header>
+
+    <div id="imagecontainer">
+        <img src="../Benodigde bestanden/commanderkeen.jpg" alt="commanderkeen" id="commanderkeen">
+    </div>
+    <main>
+        <p id="welkomtext">Onlangs is Commander Keen: Goodbye Galaxy! verschenen en dus hebben wij, in samenwerking met 
+             id Software een toffe prijsvraag voor jullie. Vanaf nu maak je kans op een van de vier exemplaren van de game. Vul onderstaande gegevens in en geef antwoord op de volgende vraag:
+        </p>
+        <h4 id="vraag">Tegen welk buitenaards ras neemt Commander Keen het op in Goodby Galaxy!? 
+        </h4>
+        <p id="comment">Wie weet maak jij kans op een van de vier Limited Edition uitvoeringen van de game Commander Keen: Goodbye Galaxy!</p>
+    </main>
+    
+    <form>
+    <div class="form-row">
+        <label for="firstname" id="firstname1">Voornaam:</label>
+        <input type="text" id="firstname" name="firstname">
+        <label for="lastname" id="lastname1">Achternaam:</label>    
+        <input type="text" id="lastname" name="lastname">
+    </div>
+
+    <div class="form-row">
+        <label for="address" id="address1">Adres:</label>
+        <input type="text" id="address" name="address">
+        <label for="housenumber" id="housenumber1">Huisnummer:</label>
+        <input type="text" id="housenumber" name="housenumber">
+    </div>
+
+    <div class="form-row">
+        <label for="postcode" id="postcode1">Postcode:</label>
+        <input type="text" id="postcode" name="postcode">
+        <label for="city" id="city1">Stad:</label>
+        <input type="text" id="city" name="city">
+    </div>
+
+    <div class="form-row">
+        <label id="genderLabel1">Geslacht:</label>
+        <div class="radio-group">
+            <input type="radio" id="man" name="gender" value="man">
+            <label for="man" id="man1">Man</label>
+            <input type="radio" id="vrouw" name="gender" value="vrouw">
+            <label for="vrouw" id="vrouw1">Vrouw</label>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other" id="other1">Overig</label>
+        </div>
+    </div>
+
+    <div class="form-row">
+        <label for="birthdate" id="birthdate1">Geboortedatum:</label>
+        <input type="date" id="birthdate" name="birthdate">
+    </div>
+
+    <div class="form-row">
+        <input type="submit" value="Verzenden">
+    </div>
+
+    <div class="form-row">
+        <label for="answer" id="answer1">Antwoord:</label>
+        <input type="text" id="answer" name="answer">
+    </div>
+    </form>
+</body>
+</html>
